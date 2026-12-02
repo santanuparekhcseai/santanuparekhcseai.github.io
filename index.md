@@ -1,0 +1,1 @@
+---\nlayout: default\n---\n# Welcome to My Blog\n\nThis is a minimalistic Hermes‑style blog hosted on GitHub Pages.
